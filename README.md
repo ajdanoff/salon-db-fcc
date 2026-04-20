@@ -69,3 +69,5 @@ Welcome to My Salon, how can I help you?
 ## License
 
 This project is part of freeCodeCamp educational work.
+
+Signed by my GPG
